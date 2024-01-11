@@ -1,6 +1,6 @@
 ### Steps to make changes to the fork, create a new branch and merge
 
-mjo-au-fhir-base is a fork of [au-fhir-base](https://github.com/hl7au/au-fhir-core)
+mjo-au-fhir-core is a fork of [au-fhir-core](https://github.com/hl7au/au-fhir-core)
 
 In mjo-au-fhir-core root folder
 
